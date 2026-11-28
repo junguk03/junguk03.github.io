@@ -4,86 +4,13 @@
 # 공부 중 — PortSwigger 랩 → 같은 유형 워게임 → n-day 재현 순서 (security_report 저장소)
 studying:
   name: "PortSwigger Web Security Academy"
-  updated: "2026-11-13"
+  updated: "2026-11-28"
   repo: "https://github.com/junguk03/security_report"
   tracks:
-    - { topic: "SQL injection (Blind 포함)", done: 3, total: 18 }
+    - { topic: "SQL injection (Blind 포함)", done: 8, total: 18 }
     - { topic: "Authentication (브루트포스 관련)", done: 0, total: 0, note: "시작 전" }
     - { topic: "OS command injection (Blind 포함)", done: 0, total: 0, note: "시작 전" }
     - { topic: "Access control", done: 0, total: 0, note: "시작 전" }
-
-# 주요 프로젝트
-projects:
-  - name: "GlassHouse CTF"
-    role: "보안 동아리 writeup · 4인 팀 · 팀장"
-    period: "2026.10 ~"
-    desc: "Flask로 원서 접수 서비스를 직접 만들고, 2명씩 두 조로 나눠 서비스 사본에 취약점을 심은 문제를 출제한 뒤 상대 조와 바꿔 푸는 화이트박스 CTF 프로젝트입니다. 소스는 공개하고 플래그만 비공개로 둡니다."
-    points:
-      - "공통 레이아웃·컴포넌트·메인 화면, 팀 개발 가이드·CTF 규칙·출제 절차 문서, 깃 관리 담당 (Pull Request로만 병합)"
-      - "직접 출제: 02-idor, 03-bac, 04-XSS · 팀 전체 문제 9개 (Easy 4, Medium 5)"
-      - "출제·풀이 과정을 블로그에 기록 (소개 1편, 출제 3편, 풀이 5편)"
-      - "수원대학교 IT 전공역량 강화 그룹활동 지원 프로그램 선발 (2026.10 ~ 12)"
-      - "12월 동아리 내부 대회용 CTFd 테마 제작"
-    stack: ["Python", "Flask", "Jinja2", "Docker", "CTFd"]
-    links:
-      - { label: "GitHub", url: "https://github.com/junguk03/Write_Up_GlassHouse" }
-      - { label: "소개 글", url: "https://blog.naver.com/junkuk9503/224449794694" }
-
-  - name: "Claude MCP Agent"
-    role: "개인 · 진행 중"
-    period: "2026.11 ~"
-    desc: "직접 만든 MCP 서버(lab-tools)를 Claude Code 에이전트에 연결해 로컬 Docker의 OWASP Juice Shop을 정찰하게 하고, 그 결과를 사람이 직접 검증하는 학습용 실험입니다."
-    points:
-      - "도구 4개(port_scan, http_get, extract_links, find_in_page). 요청은 http://127.0.0.1:3000·localhost:3000과 완전히 일치할 때만 허용하고, 모든 호출을 허용·거부·오류로 나눠 감사 로그에 기록"
-      - "첫 정찰에서 본문 4000바이트 제한 때문에 JS의 API 경로를 못 찾음 → 서버가 본문 전체(최대 5MB)를 읽고 서버에 고정된 패턴으로 필요한 것만 돌려주는 도구 추가"
-      - "같은 지시문으로 5회 실험: 새 도구 4회(Fable 5.2, Sonnet 5.5 각 2회)는 모두 정답지 API 경로 41개를 찾고 규칙 위반 0건, 옛 도구는 요청 3회 후 멈춤 → 결과를 가른 건 모델보다 도구 설계"
-      - "Sonnet 5.5가 Fable 5.2의 약 1/4 비용으로 같은 경로를 찾음"
-      - "에이전트가 보고한 /rest/memories를 직접 확인: 인증 없이 사진을 올린 사용자 5명의 이메일·비밀번호 해시 등이 응답에 포함 (OWASP API3)"
-    stack: ["Python", "MCP", "Claude Code", "nmap", "Docker"]
-    links:
-      - { label: "GitHub", url: "https://github.com/junguk03/Claude_MCP_Agent" }
-      - { label: "실험 ① 첫 정찰", url: "https://blog.naver.com/junkuk9503/224476956163" }
-      - { label: "② 4000바이트 문제", url: "https://blog.naver.com/junkuk9503/224477436421" }
-      - { label: "③ 정찰 규칙", url: "https://blog.naver.com/junkuk9503/224477448075" }
-      - { label: "④ 5회 실험", url: "https://blog.naver.com/junkuk9503/224477487866" }
-
-  - name: "안심 계약 가디언 (GuardUp)"
-    role: "한이음 드림업 2026 · 5인 팀 · 팀장"
-    period: "2026.04 ~ 2026.10"
-    desc: "자립준비청년을 위한 AI 전세 계약서 분석 앱입니다. 계약서 사진을 OCR로 읽고, 개인정보를 마스킹한 뒤 공공 API와 GPT-4o + RAG로 위험 조항과 위험도를 알려줍니다. Flutter 앱과 FastAPI 서버를 연동해 AWS EC2에 배포했습니다."
-    points:
-      - "Privacy-First 설계: 이름·주소는 KLUE-NER, 주민번호·전화번호는 정규식으로 마스킹하고 외부 LLM에는 마스킹된 텍스트만 전달"
-      - "분석이 끝나면 원문 매핑 테이블 즉시 파기, Redis 세션 30분 TTL"
-      - "개발보고서·제작설계서·API 명세서 작성, 문서와 코드 간 스펙 불일치 교정"
-    stack: ["Flutter", "GetX", "FastAPI", "LangChain", "ChromaDB", "Redis", "CLOVA OCR"]
-    links:
-      - { label: "Backend", url: "https://github.com/Guard-Up/Guard_Up_Backend" }
-      - { label: "App", url: "https://github.com/Guard-Up/Guard_Up_App" }
-
-# 워게임 익스플로잇 코드 (test_exploit_code 저장소) + 풀이 글
-exploits:
-  repo: "https://github.com/junguk03/test_exploit_code"
-  desc: "Dreamhack 워게임과 PortSwigger 랩을 풀면서 직접 작성한 Python 익스플로잇 코드와 풀이 글입니다."
-  items:
-    - { type: "NoSQL Injection", what: "MongoDB $regex로 FLAG 한 글자씩 추출, CouchDB _all_docs 조회, 객체 주입 인증 우회" }
-    - { type: "SQL Injection", what: "Blind SQLi(substr)로 admin 비밀번호 추출 자동화" }
-    - { type: "SSRF", what: "10진수 IP 표기(2130706433)로 필터 우회 후 내부 포트 브루트포스" }
-    - { type: "Command Injection", what: "쿠키 값에 $(...) 삽입 → 결과를 외부 서버로 전송" }
-    - { type: "Path Traversal → RCE", what: "tomcat-users.xml 유출로 계정 획득 → Manager로 WAR 웹셸 배포" }
-    - { type: "Crypto", what: "AES-CBC Padding Oracle Attack으로 키 없이 암호문 복호화" }
-    - { type: "로직 버그 / 접근제어", what: "대소문자 비교 미흡을 이용한 비밀번호 변경, Referer·헤더 조작 + 문서 ID 브루트포스" }
-    - { type: "Authentication (PortSwigger)", what: "X-Forwarded-For로 IP 차단 우회, 에러 메시지·응답 시간 차이로 사용자명 열거" }
-  posts:
-    - { title: "Secret Data — Blind SQL Injection", url: "https://blog.naver.com/junkuk9503/224333268246" }
-    - { title: "Simple Note Manager", url: "https://blog.naver.com/junkuk9503/224335264636" }
-    - { title: "Another Ping", url: "https://blog.naver.com/junkuk9503/224335396921" }
-    - { title: "Tomcat Manager", url: "https://blog.naver.com/junkuk9503/224338403978" }
-    - { title: "NoSQL-CouchDB", url: "https://blog.naver.com/junkuk9503/224341863557" }
-    - { title: "baby-union", url: "https://blog.naver.com/junkuk9503/224343611136" }
-    - { title: "Switching Command", url: "https://blog.naver.com/junkuk9503/224347182327" }
-    - { title: "Padding Oracle", url: "https://blog.naver.com/junkuk9503/224370201618" }
-    - { title: "CProxy: Inject", url: "https://blog.naver.com/junkuk9503/224471416620" }
-    - { title: "Addition calculator", url: "https://blog.naver.com/junkuk9503/224474641184" }
 
 # 재현 · 제보 · 오픈소스 기여
 research:
@@ -92,7 +19,7 @@ research:
     date: "2026.09"
     desc: "공개된 Apache HTTP Server 경로 조작 취약점을 재현하고 블로그에 정리했습니다."
     links:
-      - { label: "재현 글", url: "https://blog.naver.com/junkuk9503/224414562448" }
+      - { label: "재현 글", url: "https://blog.naver.com/jung_uk_/224414562448" }
   - name: "flaskbb-plugin-conversations PR #1"
     kind: "오픈소스 기여"
     date: "2026.09"
@@ -108,13 +35,13 @@ research:
 activities:
   - name: "WHITEHAT 2026 예선"
     date: "2026.11.07"
-    desc: "국방부 주최·사이버작전사령부 주관 사이버 보안 경진대회 대학생부 온라인 예선에 4인 팀 GlassHouse로 참가. 웹 Thumbnail, 포렌식 SNAFU를 직접 풀었고 팀 결과는 900점, 대학생부 64등입니다."
+    desc: "대학생부 온라인 예선, 4인 팀 GlassHouse. 웹·포렌식 문제를 직접 풀었고 팀 900점, 대학생부 64등."
     links:
-      - { label: "풀이 글", url: "https://blog.naver.com/junkuk9503/224470305727" }
+      - { label: "풀이 글", url: "https://blog.naver.com/jung_uk_/224470305727" }
       - { label: "대회 페이지", url: "https://whitehat2026.kr" }
   - name: "수원대 IT 그룹활동 지원 프로그램"
     date: "2026.10"
-    desc: "IT 전공역량 강화를 위한 그룹활동 지원 프로그램에 GlassHouse 팀(4인, 팀장)으로 선발되어 2026년 12월까지 활동."
+    desc: "GlassHouse 팀(4인, 팀장)으로 선발되어 2026년 12월까지 활동."
 
 # 자격증
 certs:
@@ -122,7 +49,7 @@ certs:
 
 # 기타 프로젝트 — 간단한 설명만 (이력서에는 넣지 않음)
 others:
-  - { name: "Planner (사용 중)", desc: "직접 쓰려고 만든 일정·메모 캘린더 웹앱. 월간·주간 뷰, 일정 추가·수정·삭제, 드래그로 날짜·시간 이동, 캘린더 위에 고정하는 메모, 튜토리얼. Supabase로 데이터 관리와 기기 간 동기화, Vercel로 배포.", url: "https://github.com/junguk03/planner", demo: "https://planner-blond-seven.vercel.app" }
+  - { name: "Planner (사용 중)", desc: "직접 쓰려고 만든 일정·메모 캘린더 웹앱. 월간·주간 뷰, 일정 추가·수정·삭제, 드래그로 날짜·시간 이동, 캘린더 위에 고정하는 메모, 튜토리얼, 계획 파일(일정·메모)을 메뉴에서 불러오는 기능. Supabase로 데이터 관리와 기기 간 동기화, Vercel로 배포.", url: "https://github.com/junguk03/planner", demo: "https://planner-blond-seven.vercel.app" }
   - { name: "한국어 프롬프트 인젝션 측정 (KPI-Rules)", desc: "한국어 공격 프롬프트 300여 건을 모아 LLM이 얼마나 막는지 측정한 실험. 첫 측정에서 Haiku 4.5 기준 300건 중 6건 우회(픽션 프레이밍, 시스템 프롬프트 누출).", url: "https://github.com/junguk03/Prompt_Injection_Solution" }
   - { name: "LLM 코드 취약점 스캐너", desc: "Gemini API로 소스코드를 분석해 CWE 기준으로 취약점·심각도·수정 방법을 출력하는 CLI 도구.", url: "https://github.com/junguk03/CVE_Vulnerability_Tools" }
   - { name: "Clash Royale 전적 검색", desc: "Supercell API로 플레이어 정보와 전투 기록을 조회하는 서비스. Node.js Express 백엔드 + Flutter Web.", url: "https://github.com/junguk03/ClashRoyalProject" }

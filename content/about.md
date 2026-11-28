@@ -20,7 +20,7 @@ description: "웹 취약점 분석·모의해킹을 공부하는 정보보호학
 2. 같은 유형의 **워게임**(Dreamhack)을 풀며 익스플로잇 코드를 직접 짠다
 3. 공개된 취약점을 **n-day로 재현**하고 원인과 대응까지 정리한다
 
-글은 모두 직접 쓰고, 실패한 시도도 함께 기록합니다. 진행 상황은 [security_report](https://github.com/junguk03/security_report)에, 워게임·CTF 풀이 글은 [네이버 블로그](https://blog.naver.com/junkuk9503)에 있습니다.
+글은 모두 직접 쓰고, 실패한 시도도 함께 기록합니다. 진행 상황은 [security_report](https://github.com/junguk03/security_report)에, 워게임·CTF 풀이 글은 [네이버 블로그](https://blog.naver.com/jung_uk_)에 있습니다.
 
 ## 다뤄 본 취약점
 
@@ -47,4 +47,4 @@ description: "웹 취약점 분석·모의해킹을 공부하는 정보보호학
 ## Links
 
 - GitHub — [github.com/junguk03](https://github.com/junguk03)
-- Naver Blog — [blog.naver.com/junkuk9503](https://blog.naver.com/junkuk9503)
+- Naver Blog — [blog.naver.com/jung_uk_](https://blog.naver.com/jung_uk_)

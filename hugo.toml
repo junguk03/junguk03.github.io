@@ -9,7 +9,7 @@ enableRobotsTXT = true
   tagline = "Web Security · 취약점 분석 공부 중"
   intro = "수원대학교 정보보호학과 학생입니다. 웹 취약점 분석과 모의해킹을 공부하며, 직접 풀고 재현한 것만 실패한 시도까지 기록합니다."
   github = "https://github.com/junguk03"
-  naver = "https://blog.naver.com/junkuk9503"
+  naver = "https://blog.naver.com/jung_uk_"
 
 [menus]
   [[menus.main]]

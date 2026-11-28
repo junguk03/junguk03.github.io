@@ -8,12 +8,7 @@
 
 <section>
   <h2>프로젝트</h2>
-  <div class="grid">{{ range $d.projects }}{{ partial "project-card.html" . }}{{ end }}</div>
-</section>
-
-<section>
-  <h2>익스플로잇 코드</h2>
-  {{ partial "exploits.html" . }}
+  <div class="grid two">{{ range .Pages.ByWeight }}{{ partial "project-card.html" . }}{{ end }}</div>
 </section>
 
 <section>

@@ -25,10 +25,16 @@ hugo server -D             # 초안까지 미리보기
 | 키 | 내용 |
 | --- | --- |
 | `studying` | 공부 중인 PortSwigger 진행률 (`done` / `total`, `updated` 날짜도 같이 고치기) |
-| `projects` | 주요 프로젝트 카드 |
-| `exploits` | 워게임 익스플로잇 코드 목록 |
+| `research` | 재현·제보·오픈소스 기여 |
+| `certs` | 자격증 |
 | `activities` | 대회·활동 |
 | `others` | 기타 프로젝트 (Projects 페이지 맨 아래에 짧은 설명만) |
+
+## 프로젝트 상세 페이지
+
+주요 프로젝트는 `content/projects/` 안의 파일 하나가 프로젝트 하나다.
+위쪽 front matter의 `summary`가 목록 카드에 나오고, 본문이 `자세히 보기` 페이지가 된다.
+`weight`가 작을수록 앞에 온다. 새 프로젝트는 기존 파일을 복사해서 고치면 된다.
 
 ## 배포
 

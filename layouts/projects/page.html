@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="prose">
+  <p class="back"><a href="{{ "/projects/" | relURL }}">← 프로젝트</a></p>
+  <header class="page-head">
+    <p class="cmd"><span class="prompt">$</span> cat ./projects/{{ .File.ContentBaseName }}</p>
+    <h1>{{ .Title }}</h1>
+    <p class="meta">{{ .Params.role }}{{ with .Params.period }} · {{ . }}{{ end }}</p>
+    <p class="lede">{{ .Params.summary }}</p>
+    {{ with .Params.stack }}<ul class="chips">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+    {{ with .Params.links }}<p class="hero-links">{{ range . }}<a class="btn ghost" href="{{ .url }}">{{ .label }} ↗</a>{{ end }}</p>{{ end }}
+  </header>
+  {{ .Content }}
+  <p class="back"><a href="{{ "/projects/" | relURL }}">← 프로젝트 목록</a></p>
+</article>
+{{ end }}

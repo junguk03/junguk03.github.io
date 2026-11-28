@@ -19,9 +19,8 @@
 <section>
   <p class="cmd"><span class="prompt">$</span> ls ./projects</p>
   <h2>프로젝트</h2>
-  <div class="grid">
-    {{ range $d.projects }}{{ partial "project-card.html" . }}{{ end }}
-    {{ partial "exploits.html" . }}
+  <div class="grid two">
+    {{ range (where site.RegularPages "Section" "projects").ByWeight }}{{ partial "project-card.html" . }}{{ end }}
   </div>
   <p><a href="{{ "/projects/" | relURL }}">자격증·기타 프로젝트까지 보기 →</a></p>
 </section>

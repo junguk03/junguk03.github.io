@@ -1,8 +1,7 @@
-<article class="card">
-  <h3>{{ .name }}</h3>
-  <p class="meta">{{ with .role }}{{ . }}{{ end }}{{ with .period }} · {{ . }}{{ end }}</p>
-  <p>{{ .desc }}</p>
-  {{ with .points }}<ul class="points">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
-  {{ with .stack }}<ul class="chips">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
-  {{ with .links }}<p class="card-links">{{ range . }}<a href="{{ .url }}">{{ .label }} →</a>{{ end }}</p>{{ end }}
+<article class="card project">
+  <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  <p class="meta">{{ .Params.role }}{{ with .Params.period }} · {{ . }}{{ end }}</p>
+  <p>{{ .Params.summary }}</p>
+  {{ with .Params.stack }}<ul class="chips">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+  <p class="card-links"><a href="{{ .RelPermalink }}">자세히 보기 →</a></p>
 </article>
