@@ -14,6 +14,13 @@ studying:
 
 # 재현 · 제보 · 오픈소스 기여
 research:
+  - name: "h11 HTTP 요청 스머글링 (CVE-2025-43859) 재현"
+    kind: "n-day 재현"
+    date: "2026.12"
+    desc: "chunked 본문의 줄바꿈 2바이트를 확인하지 않는 원인을 코드와 패치로 분석하고, 직접 만든 모의 프록시로 로컬에서 재현했습니다. 0.15.0도 취약하고 0.16.0에서 막히는 것을 확인했습니다."
+    links:
+      - { label: "재현 글", url: "https://blog.naver.com/jung_uk_/224533780652" }
+      - { label: "분석 노트·코드", url: "https://github.com/junguk03/N-day_Vuln_Report" }
   - name: "Apache 경로 조작 (CVE-2021-41773) 재현"
     kind: "n-day 재현"
     date: "2026.09"
