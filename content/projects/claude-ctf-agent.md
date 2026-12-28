@@ -7,6 +7,7 @@ summary: "웹 CTF·워게임을 AI 에이전트와 함께 풀기 위한 작업 �
 stack: ["Python", "Claude Code", "Burp Suite"]
 links:
   - { label: "GitHub", url: "https://github.com/junguk03/Claude_CTF_Agent" }
+  - { label: "제작 글", url: "https://blog.naver.com/jung_uk_/224486760575" }
 ---
 
 ## 개요
@@ -48,3 +49,16 @@ links:
 - 기능마다 DB 계정이 달라, 정렬 순서·응답 시간·집계 값·오류 메시지·통계 테이블 카운터라는 서로 다른 통로로 열쇠 조각 5개를 읽었습니다.
 - 조각으로 키를 만들어 암호문을 받고 로컬에서 복호화해 플래그를 얻었습니다.
 - AI 사용 범위: Claude Code가 Burp 기록 분석, 요청 전송, 추출, 복호화를 했고, 사람은 Burp 수집과 진행 지시를 했습니다.
+
+## 대회 적용: Layer7 CTF 2026 Pipecake (못 푼 문제)
+
+소스 없이 주어진 Nix 기반 CI/CD 플랫폼 문제입니다. 모든 runner가 쓰기 가능한 `/nix` 볼륨을 함께 쓴다는 점을 찾아 공격 후보로 적어 두었지만, 플래그는 얻지 못했습니다.
+
+- 공유 서버에서 다른 참가자의 작업에 영향을 주는 쓰기 공격이 대회 규칙에 걸리는지 확인하기 전이라 보류했습니다.
+- 대회가 끝난 뒤 정답 풀이와 비교해 어디서 갈렸는지 정리했습니다.
+- AI 사용 범위: 분석과 기록은 Claude가, 실제 요청과 파이프라인 실행은 사람이 했습니다.
+
+## 관련 글
+
+- [웹 CTF용 AI 에이전트 키트 만들기](https://blog.naver.com/jung_uk_/224486760575)
+- [Pipecake 복기 — 취약점은 찾았는데 플래그는 못 얻은 문제](https://blog.naver.com/jung_uk_/224486773097)

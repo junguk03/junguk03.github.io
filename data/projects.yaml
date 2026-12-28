@@ -33,6 +33,11 @@ research:
 
 # 활동
 activities:
+  - name: "GlassHouse Christmas CTF 개최"
+    date: "2026.12.21"
+    desc: "동아리원 5팀이 참가한 웹 CTF를 팀장으로 기획·운영하고, 종강총회에서 결과를 발표."
+    links:
+      - { label: "대회 후기", url: "https://blog.naver.com/jung_uk_/224525724454" }
   - name: "WHITEHAT 2026 예선"
     date: "2026.11.07"
     desc: "대학생부 온라인 예선, 4인 팀 GlassHouse. 웹·포렌식 문제를 직접 풀었고 팀 900점, 대학생부 64등."
@@ -40,8 +45,8 @@ activities:
       - { label: "풀이 글", url: "https://blog.naver.com/jung_uk_/224470305727" }
       - { label: "대회 페이지", url: "https://whitehat2026.kr" }
   - name: "수원대 IT 그룹활동 지원 프로그램"
-    date: "2026.10"
-    desc: "GlassHouse 팀(4인, 팀장)으로 선발되어 2026년 12월까지 활동."
+    date: "2026.10 ~ 12"
+    desc: "GlassHouse 팀(4인, 팀장)으로 선발되어 총 30시간 활동하고 최종 보고서까지 제출."
 
 # 자격증
 certs:
