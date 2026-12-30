@@ -100,3 +100,7 @@ h3{font-size:18px;margin:0}
 .footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .footer-links{display:flex;gap:16px}
 @media (max-width:560px){.grid.two{grid-template-columns:1fr}h1{font-size:30px}.wrap{padding:0 16px}.topbar-inner{gap:8px}.brand{font-size:15px}.nav{gap:10px;font-size:13px}.theme-toggle{width:28px;height:28px}.vulns{grid-template-columns:1fr;gap:0}.vulns dd{margin-bottom:8px}.progress li{grid-template-columns:minmax(0,1fr) 72px 48px}.timeline li{flex-direction:column;gap:2px}.when{flex:none}}
+.toc{margin:0 0 24px;padding:10px 16px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:15.5px}
+.toc summary{cursor:pointer;font-weight:600}
+.toc ul{margin:6px 0;padding-left:1.2em}
+.prose img{display:block;max-width:100%;height:auto;margin:1em 0;border:1px solid var(--line);border-radius:10px}

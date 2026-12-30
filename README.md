@@ -18,6 +18,14 @@ hugo server -D             # 초안까지 미리보기
 
 다 쓰면 파일 맨 위 `draft: true`를 지우거나 `false`로 바꾼 뒤 push 하면 공개돼요.
 
+## 새 재현 보고서 쓰기
+
+```bash
+hugo new research/대상-cve-번호/index.md   # archetypes/research.md 양식으로 생성
+```
+
+캡처는 같은 폴더에 넣고 `![설명](파일.png)`으로 부른다. 다 쓰면 `data/projects.yaml`의 `research`에 보고서 링크를 추가한다.
+
 ## 프로젝트·활동 수정
 
 `data/projects.yaml`만 고치면 Home과 Projects 페이지에 같이 반영돼요.
