@@ -13,17 +13,8 @@
 
 <section>
   <h2>재현 · 제보 · 기여</h2>
-  {{ partial "research.html" . }}
-</section>
-
-<section>
-  <h2>공부 중</h2>
-  {{ partial "studying.html" . }}
-</section>
-
-<section>
-  <h2>활동</h2>
-  {{ partial "activities.html" . }}
+  {{ partial "research.html" (first 4 $d.research) }}
+  <p class="more"><a href="{{ "/research/" | relURL }}">모두 보기 →</a></p>
 </section>
 
 <section>

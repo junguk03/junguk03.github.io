@@ -2,7 +2,7 @@
   {{ range site.Data.projects.activities }}
   <li>
     <span class="when">{{ .date }}</span>
-    <div><b>{{ .name }}</b> — {{ .desc }}{{ range .links }} <a href="{{ .url }}">{{ .label }}</a>{{ end }}</div>
+    <div><b>{{ .name }}</b> — {{ .desc }}{{ range .links }} <a href="{{ .url }}">{{ .label }} →</a>{{ end }}</div>
   </li>
   {{ end }}
 </ul>

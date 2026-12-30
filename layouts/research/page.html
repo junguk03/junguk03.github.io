@@ -1,8 +1,8 @@
 {{ define "main" }}
 <article class="prose">
-  <p class="back"><a href="{{ "/projects/" | relURL }}">← 재현 · 제보 · 기여</a></p>
+  <p class="back"><a href="{{ "/research/" | relURL }}">← 재현 보고서</a></p>
   <header class="page-head">
-    <p class="cmd"><span class="prompt">$</span> cat ./research/{{ .File.ContentBaseName }}</p>
+    <p class="cmd"><span class="prompt">$</span> cat ./reports/{{ .File.ContentBaseName }}</p>
     <h1>{{ .Title }}</h1>
     <p class="meta">{{ .Date.Format "2006.01.02" }}{{ with .Params.cve }} · {{ . }}{{ end }}{{ with .Params.severity }} · {{ . }}{{ end }}</p>
     {{ with .Params.summary }}<p class="lede">{{ . }}</p>{{ end }}

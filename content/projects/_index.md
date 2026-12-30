@@ -1,4 +1,4 @@
 ---
 title: "Projects"
-description: "보안 프로젝트, 워게임 익스플로잇 코드, 지금 공부 중인 것"
+description: "보안 프로젝트와 취약점 재현 · 제보 · 기여"
 ---

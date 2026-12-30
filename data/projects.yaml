@@ -1,4 +1,4 @@
-# 사이트의 프로젝트·활동 데이터. 여기만 고치면 Home과 Projects 페이지에 같이 반영된다.
+# 사이트의 프로젝트·활동 데이터. 여기만 고치면 Home, Projects, 재현 보고서 페이지에 반영된다.
 # 원칙: 저장소, 블로그 글, 증빙 문서로 확인되는 사실만 적는다.
 
 # 공부 중 — PortSwigger 랩 → 같은 유형 워게임 → n-day 재현 순서 (security_report 저장소)
@@ -13,27 +13,28 @@ studying:
     - { topic: "Access control", done: 0, total: 0, note: "시작 전" }
 
 # 재현 · 제보 · 오픈소스 기여
+# Projects에는 위에서부터 4개만 보인다. 대표로 보일 것을 위에 둔다. 보고서가 있으면 report에 주소를 적는다.
 research:
   - name: "h11 HTTP 요청 스머글링 (CVE-2025-43859) 재현"
     kind: "n-day 재현"
     date: "2026.12"
     desc: "chunked 본문의 줄바꿈 2바이트를 확인하지 않는 원인을 코드와 패치로 분석하고, 직접 만든 모의 프록시로 로컬에서 재현했습니다. 0.15.0도 취약하고 0.16.0에서 막히는 것을 확인했습니다."
+    report: "/research/h11-cve-2025-43859/"
     links:
-      - { label: "분석 보고서", url: "/research/h11-cve-2025-43859/" }
-      - { label: "재현 글", url: "https://blog.naver.com/jung_uk_/224533780652" }
-      - { label: "분석 노트·코드", url: "https://github.com/junguk03/N-day_Vuln_Report" }
+      - { label: "블로그", url: "https://blog.naver.com/jung_uk_/224533780652" }
+      - { label: "GitHub", url: "https://github.com/junguk03/N-day_Vuln_Report" }
   - name: "Apache 경로 조작 (CVE-2021-41773) 재현"
     kind: "n-day 재현"
     date: "2026.09"
     desc: "공개된 Apache HTTP Server 경로 조작 취약점을 재현하고 블로그에 정리했습니다."
     links:
-      - { label: "재현 글", url: "https://blog.naver.com/jung_uk_/224414562448" }
+      - { label: "블로그", url: "https://blog.naver.com/jung_uk_/224414562448" }
   - name: "flaskbb-plugin-conversations PR #1"
     kind: "오픈소스 기여"
     date: "2026.09"
     desc: "require_message_box_space 함수에 남아 있던 디버그용 print 한 줄을 제거하는 PR이 master에 머지되었습니다. 동작 변화 없는 코드 정리 기여입니다."
     links:
-      - { label: "PR", url: "https://github.com/flaskbb/flaskbb-plugin-conversations/pull/1" }
+      - { label: "GitHub", url: "https://github.com/flaskbb/flaskbb-plugin-conversations/pull/1" }
   - name: "Neon 버그바운티 보고서 제출 (HackerOne)"
     kind: "취약점 제보"
     date: "2026.10 ~ 11"
@@ -45,16 +46,23 @@ activities:
     date: "2026.12.21"
     desc: "동아리원 5팀이 참가한 웹 CTF를 팀장으로 기획·운영하고, 종강총회에서 결과를 발표."
     links:
-      - { label: "대회 후기", url: "https://blog.naver.com/jung_uk_/224525724454" }
+      - { label: "블로그", url: "https://blog.naver.com/jung_uk_/224525724454" }
   - name: "WHITEHAT 2026 예선"
     date: "2026.11.07"
     desc: "대학생부 온라인 예선, 4인 팀 GlassHouse. 웹·포렌식 문제를 직접 풀었고 팀 900점, 대학생부 64등."
     links:
-      - { label: "풀이 글", url: "https://blog.naver.com/jung_uk_/224470305727" }
+      - { label: "블로그", url: "https://blog.naver.com/jung_uk_/224470305727" }
       - { label: "대회 페이지", url: "https://whitehat2026.kr" }
   - name: "수원대 IT 그룹활동 지원 프로그램"
     date: "2026.10 ~ 12"
     desc: "GlassHouse 팀(4인, 팀장)으로 선발되어 총 30시간 활동하고 최종 보고서까지 제출."
+
+# Home의 최근 글에 보일 블로그 글. 전부 적지 않고 대표적인 것만 고른다. 보고서는 자동으로 섞인다(합쳐서 최근 5개).
+posts:
+  - { date: "2026.12.30", title: "Claude CTF Agent — GlassHouse 대상 12문제 중 11문제, 그리고 값 하나 때문에 놓친 1문제", url: "https://blog.naver.com/jung_uk_/224536017180" }
+  - { date: "2026.12.28", title: "MCP 정찰 에이전트 실험 ⑥ GET으로 더 깊이 읽고, 방향을 다시 잡았다", url: "https://blog.naver.com/jung_uk_/224534446106" }
+  - { date: "2026.12.21", title: "[GlassHouse 대회 후기] GlassHouse 웹 CTF 개최", url: "https://blog.naver.com/jung_uk_/224525724454" }
+  - { date: "2026.11.22", title: "Pipecake 복기 — 취약점은 찾았는데 플래그는 못 얻은 문제", url: "https://blog.naver.com/jung_uk_/224486773097" }
 
 # 자격증
 certs:

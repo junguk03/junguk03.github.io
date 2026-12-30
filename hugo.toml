@@ -21,8 +21,8 @@ enableRobotsTXT = true
     pageRef = "/projects"
     weight = 2
   [[menus.main]]
-    name = "blog"
-    pageRef = "/blog"
+    name = "reports"
+    pageRef = "/research"
     weight = 3
   [[menus.main]]
     name = "about"

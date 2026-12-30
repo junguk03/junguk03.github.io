@@ -1,9 +1,9 @@
 <ul class="research">
-  {{ range site.Data.projects.research }}
+  {{ range . }}
   <li>
     <p class="meta"><span class="kind">{{ .kind }}</span> · {{ .date }}</p>
-    <b>{{ .name }}</b>
-    <p>{{ .desc }}{{ range .links }} <a href="{{ .url }}">{{ .label }} →</a>{{ end }}</p>
+    <b>{{ with .report }}<a href="{{ . }}">{{ end }}{{ .name }}{{ if .report }}</a>{{ end }}</b>
+    <p>{{ .desc }}{{ with .report }} <a href="{{ . }}">보고서 →</a>{{ end }}{{ range .links }} <a href="{{ .url }}">{{ .label }} →</a>{{ end }}</p>
   </li>
   {{ end }}
 </ul>

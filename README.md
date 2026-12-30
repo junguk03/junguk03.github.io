@@ -1,6 +1,6 @@
 # junguk03.github.io
 
-Hugo로 만든 포트폴리오 + 블로그입니다.
+Hugo로 만든 포트폴리오 + 재현 보고서입니다.
 
 ## 로컬에서 보기
 
@@ -9,31 +9,23 @@ brew install hugo
 hugo server        # http://localhost:1313
 ```
 
-## 새 글 쓰기
-
-```bash
-hugo new blog/글-주소.md   # archetypes/blog.md 양식으로 생성 (draft: true)
-hugo server -D             # 초안까지 미리보기
-```
-
-다 쓰면 파일 맨 위 `draft: true`를 지우거나 `false`로 바꾼 뒤 push 하면 공개돼요.
-
 ## 새 재현 보고서 쓰기
 
 ```bash
 hugo new research/대상-cve-번호/index.md   # archetypes/research.md 양식으로 생성
 ```
 
-캡처는 같은 폴더에 넣고 `![설명](파일.png)`으로 부른다. 다 쓰면 `data/projects.yaml`의 `research`에 보고서 링크를 추가한다.
+캡처는 같은 폴더에 넣고 `![설명](파일.png)`으로 부른다. 다 쓰면 `draft: false`로 바꾸고, `data/projects.yaml`의 `research` 항목에 `report: "/research/폴더이름/"`을 적는다. 보고서 목록과 Home의 최근 글에는 자동으로 나온다.
 
 ## 프로젝트·활동 수정
 
-`data/projects.yaml`만 고치면 Home과 Projects 페이지에 같이 반영돼요.
+`data/projects.yaml`만 고치면 Home(공부 중·활동·최근 글), Projects(재현·제보·기여, 자격증, 기타), 재현 보고서 페이지에 반영돼요.
 
 | 키 | 내용 |
 | --- | --- |
 | `studying` | 공부 중인 PortSwigger 진행률 (`done` / `total`, `updated` 날짜도 같이 고치기) |
-| `research` | 재현·제보·오픈소스 기여 |
+| `research` | 재현·제보·오픈소스 기여 (Projects에는 위에서부터 4개) |
+| `posts` | Home 최근 글에 보일 블로그 글 (대표적인 것만) |
 | `certs` | 자격증 |
 | `activities` | 대회·활동 |
 | `others` | 기타 프로젝트 (Projects 페이지 맨 아래에 짧은 설명만) |

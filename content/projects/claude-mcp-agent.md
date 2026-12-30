@@ -7,7 +7,7 @@ summary: "직접 만든 MCP 서버로 AI 에이전트에게 로컬 Juice Shop �
 stack: ["Python", "MCP", "Claude Code", "nmap", "Docker"]
 links:
   - { label: "GitHub", url: "https://github.com/junguk03/Claude_MCP_Agent" }
-  - { label: "실험 ④ 5회 실험", url: "https://blog.naver.com/jung_uk_/224477487866" }
+  - { label: "블로그", url: "https://blog.naver.com/jung_uk_/224477487866" }
 ---
 
 ## 개요

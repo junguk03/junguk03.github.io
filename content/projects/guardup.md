@@ -6,8 +6,8 @@ period: "2026.04 ~ 2026.10"
 summary: "자립준비청년을 위한 AI 전세 계약서 분석 앱 — 개인정보를 마스킹한 뒤 위험 조항을 분석"
 stack: ["Flutter", "FastAPI", "LangChain", "ChromaDB", "Redis"]
 links:
-  - { label: "Backend", url: "https://github.com/Guard-Up/Guard_Up_Backend" }
-  - { label: "App", url: "https://github.com/Guard-Up/Guard_Up_App" }
+  - { label: "GitHub (Backend)", url: "https://github.com/Guard-Up/Guard_Up_Backend" }
+  - { label: "GitHub (App)", url: "https://github.com/Guard-Up/Guard_Up_App" }
 ---
 
 ## 개요

@@ -1,5 +1,4 @@
 {{ define "main" }}
-{{ $d := site.Data.projects }}
 <section class="hero">
   <p class="cmd"><span class="prompt">$</span> whoami</p>
   <h1>{{ site.Params.author }}</h1>
@@ -17,38 +16,26 @@
 </section>
 
 <section>
-  <p class="cmd"><span class="prompt">$</span> ls ./projects</p>
-  <h2>프로젝트</h2>
-  <div class="grid two">
-    {{ range (where site.RegularPages "Section" "projects").ByWeight }}{{ partial "project-card.html" . }}{{ end }}
-  </div>
-  <p><a href="{{ "/projects/" | relURL }}">자격증·기타 프로젝트까지 보기 →</a></p>
-</section>
-
-<section>
-  <p class="cmd"><span class="prompt">$</span> ls ./research</p>
-  <h2>재현 · 제보 · 기여</h2>
-  {{ partial "research.html" . }}
-</section>
-
-<section>
   <p class="cmd"><span class="prompt">$</span> ls ./activities</p>
   <h2>활동</h2>
   {{ partial "activities.html" . }}
 </section>
 
 <section>
-  <p class="cmd"><span class="prompt">$</span> tail ./blog</p>
+  <p class="cmd"><span class="prompt">$</span> tail ./posts</p>
   <h2>최근 글</h2>
-  {{ $posts := where site.RegularPages "Section" "blog" }}
-  {{ with $posts }}
-    <ul class="post-list">
-      {{ range first 5 . }}
-      <li><time>{{ .Date.Format "2006.01.02" }}</time> <a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-      {{ end }}
-    </ul>
-  {{ else }}
-    {{ partial "no-posts.html" . }}
+  {{ $items := slice }}
+  {{ range where site.RegularPages "Section" "research" }}
+    {{ $items = $items | append (dict "date" (.Date.Format "2006.01.02") "kind" "보고서" "title" .Title "url" .RelPermalink) }}
   {{ end }}
+  {{ range site.Data.projects.posts }}
+    {{ $items = $items | append (dict "date" .date "kind" "블로그" "title" .title "url" .url) }}
+  {{ end }}
+  <ul class="post-list">
+    {{ range first 5 (sort $items "date" "desc") }}
+    <li><time>{{ .date }}</time> <span class="kind">{{ .kind }}</span> <a href="{{ .url }}">{{ .title }}</a></li>
+    {{ end }}
+  </ul>
+  <p class="more"><a href="{{ "/research/" | relURL }}">보고서 모두 보기 →</a> <a href="{{ site.Params.naver }}">블로그 모두 보기 ↗</a></p>
 </section>
 {{ end }}

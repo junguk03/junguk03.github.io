@@ -7,8 +7,8 @@ summary: "웹 서비스를 직접 만들어 취약점 문제를 출제하고, �
 stack: ["Python", "Flask", "Jinja2", "Docker", "CTFd"]
 links:
   - { label: "GitHub", url: "https://github.com/junguk03/Write_Up_GlassHouse" }
-  - { label: "대회 후기", url: "https://blog.naver.com/jung_uk_/224525724454" }
-  - { label: "소개 글", url: "https://blog.naver.com/jung_uk_/224449794694" }
+  - { label: "블로그 (대회 후기)", url: "https://blog.naver.com/jung_uk_/224525724454" }
+  - { label: "블로그 (소개)", url: "https://blog.naver.com/jung_uk_/224449794694" }
 ---
 
 ## 개요

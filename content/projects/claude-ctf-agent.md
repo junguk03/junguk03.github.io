@@ -7,7 +7,7 @@ summary: "웹 CTF·워게임을 AI 에이전트와 함께 풀기 위한 작업 �
 stack: ["Python", "Claude Code", "Burp Suite"]
 links:
   - { label: "GitHub", url: "https://github.com/junguk03/Claude_CTF_Agent" }
-  - { label: "제작 글", url: "https://blog.naver.com/jung_uk_/224486760575" }
+  - { label: "블로그", url: "https://blog.naver.com/jung_uk_/224486760575" }
 ---
 
 ## 개요

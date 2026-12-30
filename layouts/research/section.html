@@ -1,0 +1,29 @@
+{{ define "main" }}
+<header class="page-head">
+  <p class="cmd"><span class="prompt">$</span> ls ./reports</p>
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}<p class="lede">{{ . }}</p>{{ end }}
+</header>
+
+<section>
+  <h2>보고서</h2>
+  <ul class="research">
+    {{ range .RegularPages.ByDate.Reverse }}
+    <li>
+      <p class="meta"><span class="kind">{{ .Params.cve }}</span> · {{ .Date.Format "2006.01.02" }}{{ with .Params.severity }} · {{ . }}{{ end }}</p>
+      <b><a href="{{ .RelPermalink }}">{{ .Title }}</a></b>
+      <p>{{ .Params.summary }}</p>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+
+{{ $rest := slice }}
+{{ range site.Data.projects.research }}{{ if not .report }}{{ $rest = $rest | append . }}{{ end }}{{ end }}
+{{ with $rest }}
+<section>
+  <h2>그 밖의 재현 · 제보 · 기여</h2>
+  {{ partial "research.html" . }}
+</section>
+{{ end }}
+{{ end }}
